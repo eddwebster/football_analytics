@@ -616,6 +616,7 @@ See [Mark Wilkin](https://twitter.com/biscuitchaser)'s Twitter thread for more a
 
 | Name  | Comments | Source  / method(s) to get the data |
 | ----- | -------- | ----------------------------- |
+| [11.football](https://11.football) | Directory of over 500 football apps, tools and sites, including data APIs, open datasets, stats sites, video analysis, scouting platforms and FPL tools | [Link](https://11.football) |
 | [`awesome-football`](https://github.com/openfootball/awesome-football) ⭐ by [football.db](https://github.com/openfootball) ([Gerald Bauer](https://github.com/geraldb)) | A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets | [GitHub repo](https://github.com/planetopendata/awesome-football)  |
 | [Data Hub Football data](https://datahub.io/collections/football) |  | [Link](https://datahub.io/collections/football) |
 | [European Soccer Database](https://www.kaggle.com/hugomathien/soccer/version/10) | 25k+ matches, players & teams attributes for European Professional Football | [Link](https://www.kaggle.com/hugomathien/soccer/version/10) |
