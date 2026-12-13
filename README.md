@@ -590,6 +590,7 @@ The main providers of this data are SkillCorner and Sportlogiq.
 | [FiveThirtyEight Soccer Predictions database](https://projects.fivethirtyeight.com/soccer-predictions/) | football prediction data | [Link](https://projects.fivethirtyeight.com/soccer-predictions/) |
 | [Football-Data.co.uk](https://www.football-data.co.uk/) | free bets and football betting, historical football results and a betting odds archive, live scores, odds comparison, betting advice and betting articles | [Link](https://www.football-data.co.uk/) |
 | [International football results from 1872 to 2020](https://www.kaggle.com/martj42/international-football-results-from-1872-to-2017) | an up-to-date dataset of over 40,000 international football results by [Mart Jürisoo](https://github.com/martj42) | [Link](https://www.kaggle.com/martj42/international-football-results-from-1872-to-2017) |
+| [Footalytics accuracy ledger](https://footalytics.farvor.com/accuracy) | Public, graded record of locked pre-match football predictions (win/draw/loss, over 2.5 goals, BTTS, correct score) with a downloadable settled-results CSV | Link |
 
 
 <br>
