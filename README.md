@@ -2981,6 +2981,7 @@ Section created after seeing the following tweets and threads by [Ashwin Raman](
 *    [UEFA European Cup Football Results and Qualification](https://kassiesa.net/uefa/index.html) by Bert Kassies
 *    [World Football Elo Ratings](https://www.eloratings.net/)
 *    [Club Elo Ratings](http://clubelo.com/) - [Methodology](http://clubelo.com/System). See [Episode 27: A Closer Looking into "Elo Ratings"](https://open.spotify.com/episode/5D7D5pydH9pbBWpBtjSYrF) by [The Football Fanalytics Podcast](https://open.spotify.com/show/6JwWRPMaHfGicFBtl7nI3V?si=b3c5de01d4a440b0)
+*    [GoalPrior](https://goalprior.com/) - [Methodology](https://goalprior.com/methodology) - global club and national team Hierarchical Empirical Bayes IPF attack/defense ratings, 16×16 Dixon-Coles match probabilities, and pre-match SHA-256 calibration ledger built on 625,028 completed matches (1995–2026). See [`goalprior-agent-starter`](https://github.com/gmhdsj/goalprior-agent-starter) for keyless MCP and OpenAPI 3.0 integration
 *    [Glicko Rating System](https://en.m.wikipedia.org/wiki/Glicko_rating_system) by [Mark Glickman](https://twitter.com/glicko)
 *    [Euro Club Index](https://www.euroclubindex.com/) - [Methodology](https://www.euroclubindex.com/methodology/)
 *    [World Football / Soccer Clubs Ranking](https://footballdatabase.com/ranking/world/1) by [FootballDatabase](https://footballdatabase.com/)
