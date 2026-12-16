@@ -586,6 +586,7 @@ The main providers of this data are SkillCorner and Sportlogiq.
 
 | Name  | Comments | Source  / method(s) to get the data |
 | ----- | -------- | ----------------------------- |
+| [aibetbot](https://www.aibetbot.pro/en) | model probability estimates for football, NBA and tennis matches shown next to no-vig market prices, with the uncertainty of each estimate. Every estimate is saved before kick-off and graded in public, misses included. **Note**: 18+, information only, not a betting operator | [Link](https://www.aibetbot.pro/en/tulemused) |
 | [BetExplorer](https://www.betexplorer.com/) | odds data | [Link](https://www.betexplorer.com/) |
 | [FiveThirtyEight Soccer Predictions database](https://projects.fivethirtyeight.com/soccer-predictions/) | football prediction data | [Link](https://projects.fivethirtyeight.com/soccer-predictions/) |
 | [Football-Data.co.uk](https://www.football-data.co.uk/) | free bets and football betting, historical football results and a betting odds archive, live scores, odds comparison, betting advice and betting articles | [Link](https://www.football-data.co.uk/) |
