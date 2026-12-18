@@ -1145,6 +1145,7 @@ lucpappalard) - a data-driven framework that offers a principled multi-dimension
 *    [Soccer Analytics Library](https://larsmaurath.shinyapps.io/soccer-analytics-library/) by [Lars Maurath](https://twitter.com/thesignigame)
 *    [Tracking Tagger](http://tracking-tagger.herokuapp.com/tracking_tagger) by [@danzn1](https://twitter.com/danzn1). See GitHub repo [[[link](https://github.com/znstrider/tracking_tagger)]
 *    [Twelve Football](https://twelve.football/)
+*    [Xpect](https://xpect.app/) - free Android app with pre-match probabilities for goals, corners, cards and offsides, plus team averages (home/away, shots for/against) per season and competition. Poisson-style models with a public results history
 *    [YouTubeCoder](https://fcpythonvideocoder.netlify.app/) Event video tagging Jamie Dos Anjos ([FC Python](https://twitter.com/FC_Python))
 
 
